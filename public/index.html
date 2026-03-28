@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel de Control - Seguridad Industrial</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="main-container">
+        <div class="glass-card">
+            
+            <div class="form-header">
+                <h2>Gestión de Personal</h2>
+                <p>Acceso al Sistema de Control de Andamios</p>
+            </div>
+
+            <div class="formulario-seccion" id="login-section">
+                <h3>Iniciar Sesión</h3>
+                <form id="formulario-login">
+                    <div class="input-group">
+                        <input type="text" id="log-username" placeholder="Usuario de red" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="password" id="log-password" placeholder="Contraseña" required>
+                    </div>
+                    <button type="submit" class="btn-primary">Acceder al Panel</button>
+                </form>
+                <p class="toggle-text">
+                    ¿No tienes una cuenta? 
+                    <span id="go-to-register" class="toggle-link">Crear cuenta nueva</span>
+                </p>
+            </div>
+
+            <div class="formulario-seccion" id="register-section" style="display: none;">
+                <h3>Registro de Operador</h3>
+                <form id="formulario-registro">
+                    <div class="input-group">
+                        <input type="text" id="reg-username" placeholder="Nuevo Usuario" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="password" id="reg-password" placeholder="Asignar Contraseña" required>
+                    </div>
+                    <button type="submit" class="btn-primary">Registrar en Sistema</button>
+                </form>
+                <p class="toggle-text">
+                    ¿Ya estás registrado? 
+                    <span id="go-to-login" class="toggle-link">Volver al Inicio</span>
+                </p>
+            </div>
+
+            <p id="mensaje" class="status-msg"></p>
+
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,178 @@
+/* Variables Globales - Estética Industrial */
+:root {
+    --primary: #f0ad4e; /* Amarillo de seguridad */
+    --primary-hover: #e09b3d;
+    --bg-dark: #0f1113; /* Gris casi negro */
+    --card-bg: rgba(255, 255, 255, 0.04);
+    --text-main: #ffffff;
+    --text-dim: rgba(255, 255, 255, 0.6);
+    --error: #ff4d4d;
+    --success: #2ecc71;
+}
+
+/* Configuración Base */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', sans-serif;
+    background: radial-gradient(circle at center, #1e272e 0%, var(--bg-dark) 100%);
+    color: var(--text-main);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+/* Contenedor Principal */
+.main-container {
+    width: 100%;
+    max-width: 420px;
+    padding: 20px;
+}
+
+/* Tarjeta con efecto Glassmorphism */
+.glass-card {
+    background: var(--card-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 24px;
+    padding: 40px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+}
+
+/* Cabecera */
+.form-header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.form-header h2 {
+    margin: 0;
+    font-size: 1.6rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: var(--primary);
+}
+
+.form-header p {
+    margin-top: 8px;
+    font-size: 0.85rem;
+    color: var(--text-dim);
+}
+
+/* Secciones de Formulario */
+.formulario-seccion {
+    animation: slideUp 0.4s ease-out;
+}
+
+h3 {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+    font-weight: 500;
+    border-left: 4px solid var(--primary);
+    padding-left: 12px;
+}
+
+/* Entradas de Texto (Inputs) */
+.input-group {
+    margin-bottom: 18px;
+}
+
+input {
+    width: 100%;
+    padding: 14px 16px;
+    background: rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    color: #fff;
+    font-size: 0.95rem;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+
+input:focus {
+    outline: none;
+    border-color: var(--primary);
+    background: rgba(0, 0, 0, 0.6);
+    box-shadow: 0 0 0 3px rgba(240, 173, 78, 0.2);
+}
+
+/* Botones */
+button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+
+.btn-primary {
+    background: var(--primary);
+    color: #000;
+}
+
+.btn-primary:hover {
+    background: var(--primary-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(240, 173, 78, 0.3);
+}
+
+.btn-primary:active {
+    transform: translateY(0);
+}
+
+/* Enlaces de cambio de formulario */
+.toggle-text {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 0.85rem;
+    color: var(--text-dim);
+}
+
+.toggle-link {
+    color: var(--primary);
+    cursor: pointer;
+    font-weight: 600;
+    text-decoration: none;
+    margin-left: 5px;
+    transition: color 0.2s;
+}
+
+.toggle-link:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+/* Mensajes de Estado */
+.status-msg {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 0.9rem;
+    min-height: 1.2rem;
+    font-weight: 500;
+}
+
+/* Animaciones */
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsivo para móviles */
+@media (max-width: 480px) {
+    .glass-card {
+        padding: 30px 20px;
+    }
+}
